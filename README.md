@@ -253,6 +253,7 @@ A collection of links to **free resources** and **tools** for developers. It inc
 
 - [Contrast Coolors](https://coolors.co/contrast-checker) is a tool to check the contrast of text and background colors.
 - [Colorable](https://colorable.jxnblk.com) is a tool to check the contrast of text and background colors. ⭐ [2k stars](https://github.com/jxnblk/colorable)
+- [ToolsDock Contrast Checker](https://toolsdock.online/en/tools/color-contrast-checker) is a tool to check text and background colors against WCAG 2.2 AA and AAA.
 
 ## CSS Games
 
