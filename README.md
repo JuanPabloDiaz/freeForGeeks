@@ -49,6 +49,8 @@ A collection of links to **free resources** and **tools** for developers. It inc
 
 # Frontend
 
+- [Prism](https://thamaraiselvans2005.github.io/prism/) - Try different button widths and text sizes to see where translated checkout labels get cut off. Compare the wrapped layout with the original before choosing a CSS fix.
+
 [Frontend dev bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) - Manually curated collection of resources for frontend web developers.
 
 ## Dashboards and Admin Panels
