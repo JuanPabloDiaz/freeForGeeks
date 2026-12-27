@@ -1153,6 +1153,8 @@ Datos.gov...
 
 # Resources
 
+- [Toolysite](https://toolysite.com/) - Free online tools for PDF, images, QR codes, video, text and calculators. Many of them run in the browser without uploading the file.
+
 ## Artificial Intelligence (AI)
 
 1. [ChatGPT](https://chat.openai.com) is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models.
