@@ -1063,6 +1063,7 @@ Datos.gov...
 - [Google Fonts](https://fonts.google.com) - Many free fonts are easy and quick to install on a website via a download or a link to Google's CDN.
 - [Fontshare](https://www.fontshare.com) - is a free fonts service. It’s a growing collection of professional-grade fonts, 100% free for personal and commercial use.
 - [Befonts](https://befonts.com) - Provides several unique fonts for personal or commercial use.
+- [DafontStyle](https://dafontstyle.io) - Free font library with 13,000+ fonts. Preview any font with your own text, check the full character map, and download TTF/OTF files or save your text as PNG/SVG.
 - [Font of web](https://fontofweb.com) - Identify all the fonts used on a website and how they are used.
 - [fonts.xz.style](https://fonts.xz.style) free and open source service for delivering font families to websites using CSS.
 - [Bunny](https://fonts.bunny.net) Privacy oriented Google Fonts
