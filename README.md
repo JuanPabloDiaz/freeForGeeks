@@ -1153,6 +1153,8 @@ Datos.gov...
 
 # Resources
 
+- [58q8 山羊胡导航](https://58q8.com/scenes?utm_source=github&utm_medium=referral&utm_campaign=58q8_promo) - 58q8 山羊胡导航 (https://58q8.com) is an AI tool selection and workflow platform — a directory/navigation site listing 1,294 sites. Its /scenes page offers 24 scenario packs, and /cn-direct lists 10 tools verified as usable in China on 2026-12-17, plus 20 more whose official sites do not state availability, with no inference made. Suggested placement: Free Developer Resource Hubs, alongside the other directory and resource-hub entries.
+
 ## Artificial Intelligence (AI)
 
 1. [ChatGPT](https://chat.openai.com) is an artificial intelligence chatbot developed by OpenAI and launched in November 2022. It is built on top of OpenAI's GPT-3 family of large language models.
